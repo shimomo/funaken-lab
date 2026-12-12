@@ -96,4 +96,4 @@ pnpm backtest --from 2026-09-01 --to 2026-09-07 --strategy boat1-trifecta
 
 ## ライセンス
 
-舟券ラボは [MIT license](LICENSE) の元で公開されています。
+舟券ラボは [MIT license](LICENSE) の下で公開されています。
